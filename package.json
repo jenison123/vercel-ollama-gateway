@@ -1,0 +1,15 @@
+{
+  "name": "vercel-ollama-gateway",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "typecheck": "tsc --noEmit",
+    "check-models": "node --experimental-strip-types scripts/check-models.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.21",
+    "@vercel/node": "^5.1.14",
+    "typescript": "^5.8.3"
+  }
+}
